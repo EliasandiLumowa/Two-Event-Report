@@ -142,7 +142,7 @@ export default function HomePage() {
         {!loading && mode === "sheets" && (
           <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50/80 px-3.5 py-2 text-xs text-emerald-800">
             <Database className="h-3.5 w-3.5" />
-            Terhubung langsung ke <strong>Google Sheets</strong> • {reports.length} laporan aktif
+            <strong>Terhubung</strong> • {reports.length} Database aktif
           </div>
         )}
 
