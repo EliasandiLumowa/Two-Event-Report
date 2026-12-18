@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #faf8f3;
+  color: #1c1917;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Exact Letter Portrait Print Styles untuk tombol Cetak / Save PDF (Vektor Tajam) */
+@page {
+  size: letter portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-wrapper {
+    position: static !important;
+    left: 0 !important;
+    top: 0 !important;
+    transform: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+    width: 816px !important;
+    min-height: 1056px !important;
+  }
+
+  .pdf-print-sheet {
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 8.5in !important;
+    min-height: 11in !important;
+  }
+}
